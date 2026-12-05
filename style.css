@@ -109,10 +109,10 @@ nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-
 .pill{animation:bob 5s ease-in-out infinite}.pill:nth-of-type(2){animation-delay:-1.3s}.pill:nth-of-type(3){animation-delay:-2.6s}.pill:nth-of-type(4){animation-delay:-3.9s}
 .anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .anim .rv.in{opacity:1;transform:none}
-.anim .pil.rv{opacity:1;transform:none;clip-path:inset(100% 0 0 0);transition:clip-path .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),background .2s,filter .2s,translate .25s ease}
-.anim .pil.rv.in{clip-path:inset(0)}
-.anim .pav.rv{opacity:1;transform:none;clip-path:inset(100% 0 0 0);transition:clip-path 1.8s cubic-bezier(.3,.6,.2,1)}
-.anim .pav.rv.in{clip-path:inset(-40px)}
+.anim .pil.rv{transition:opacity .7s ease var(--d,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s),background .2s,filter .2s,translate .25s ease}
+
+.anim .pav.rv{opacity:1;transform:none}.anim .pav.rv img{clip-path:inset(100% 0 0 0);transition:clip-path 1.2s cubic-bezier(.3,.6,.2,1)}
+.anim .pav.rv.in img{clip-path:inset(0)}
 .anim .path li:before{transform:scaleX(0);transform-origin:left;transition:transform .7s ease .35s}
 .anim .path li.in:before{transform:none}
 .st[open] .pl{animation:drop .4s ease}
